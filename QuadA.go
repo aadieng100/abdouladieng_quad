@@ -48,7 +48,5 @@ func QuadA(x, y int) {
 		z01.PrintRune(a)
 		z01.PrintRune('\n')
 
-	} else {
-		z01.PrintRune('\n')
 	}
 }
